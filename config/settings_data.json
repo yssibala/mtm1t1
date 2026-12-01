@@ -81,18 +81,6 @@
       },
       "announcement-bar": {
         "type": "announcement-bar",
-        "blocks": {
-          "message_wWXMHM": {
-            "type": "message",
-            "settings": {
-              "text": "Enjoy holiday discounts (applied at checkout)! Drink Responsibly and Celebrate Ceaselessly!",
-              "link": ""
-            }
-          }
-        },
-        "block_order": [
-          "message_wWXMHM"
-        ],
         "settings": {
           "display_mode": "ticker",
           "ticker_seconds": 30,
